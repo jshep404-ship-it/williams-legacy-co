@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://williamslegacyco.vercel.app/sitemap.xml
